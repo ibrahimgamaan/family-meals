@@ -1,0 +1,11 @@
+{
+  "id": "./", "name": "وجبات الشهر", "short_name": "وجبات الشهر",
+  "description": "جدول وجبات منزلية متوازنة لمدة 30 يومًا",
+  "lang": "ar", "dir": "rtl", "start_url": "./", "scope": "./", "display": "standalone",
+  "background_color": "#f2b01e", "theme_color": "#f2b01e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
